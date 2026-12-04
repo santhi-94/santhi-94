@@ -1,6 +1,25 @@
 # 💫 About Me:
-• Platform & Cloud Engineer with experience in Azure, Google cloud, Kubernetes, Terraform, CI/CD, and cloud-native infrastructure.<br><br>• Passionate about Platform Engineering and building scalable self-service platforms that improve developer productivity.<br><br>• Strong interest in AI Platform Engineering, MLOps, and the infrastructure powering modern AI applications.<br><br>• Currently learning Agentic AI and exploring how agents interact, make decisions, use tools, and collaborate to solve complex tasks.<br><br>• Curious about how AI systems are deployed, monitored, secured, and scaled in production environments.<br><br>• Enjoy understanding how systems work under the hood, from Kubernetes orchestration to distributed cloud architectures.<br><br>• Focused on building reliable, resilient, and observable platforms that can operate efficiently at scale.<br><br>• Continuous learner who enjoys experimenting with new technologies and turning concepts into practical solutions.
+• 👋 Hi, I'm Santhi Bhogavalli
 
+AI Platform Engineer
+
+Areas of Expertise
+• Generative AI Platforms
+• Azure OpenAI
+• RAG Systems
+• GitHub Copilot Enablement
+• CI/CD & DevOps
+• Kubernetes
+• Platform Engineering
+
+Currently Building
+• Enterprise AI Platforms
+• AI Governance Frameworks
+• Developer Productivity Solutions
+
+Open To
+• UK Sponsorship Opportunities
+• UAE Sponsorship Opportunities
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/rama-sai-santhi-bhogavalli-540570ab/) [![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@https://medium.com/@shanthi.bhogavalli) [![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?logo=Reddit&logoColor=white)](https://reddit.com/user/https://www.reddit.com/user/SanthiBhogavalli/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:shanthi.bhogavalli@gmail.com) 
