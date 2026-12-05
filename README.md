@@ -4,13 +4,8 @@
 AI Platform Engineer
 
 Areas of Expertise
-• Generative AI Platforms
-• Azure OpenAI
-• RAG Systems
-• GitHub Copilot Enablement
-• CI/CD & DevOps
-• Kubernetes
-• Platform Engineering
+AI Platform Engineer | LLM Infrastructure | Inference Engineering
+Terraform, Kubernetes, Python, vLLM, GPU infrastructure, model serving and observability.
 
 Currently Building
 • Enterprise AI Platforms
