@@ -4,8 +4,8 @@
 AI Platform Engineer
 
 Areas of Expertise
-AI Platform Engineer | LLM Infrastructure | Inference Engineering
-Terraform, Kubernetes, Python, vLLM, GPU infrastructure, model serving and observability.
+**AI Platform Engineer | LLM Infrastructure | Inference Engineering**
+supporting competencies Terraform, Kubernetes, Python, vLLM, GPU infrastructure, model serving and observability.
 
 Currently Building
 • Enterprise AI Platforms
